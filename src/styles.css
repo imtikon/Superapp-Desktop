@@ -1,0 +1,168 @@
+@font-face {
+  font-family: Roboto;
+  src: url('assets/fonts/Roboto/Roboto-Regular.ttf');
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url('assets/fonts/Noto_Sans/NotoSans-Regular.ttf');
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url("data:image/svg+xml,%3Csvg width='1920' height='1390' viewBox='0 0 1920 1390' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0)'%3E%3Crect width='1920' height='1390' fill='%230151CA' fill-opacity='1'/%3E%3Cg filter='url(%23filter0_d)'%3E%3Crect x='-1' y='1' width='1920' height='1390' fill='%23001F80'/%3E%3C/g%3E%3Cpath opacity='0.2' d='M0 1388C670.75 1388 1123 1390 1923 1390C259 830 670.75 0 0 0V1388Z' fill='%231F56FB'/%3E%3Cpath opacity='0.2' d='M1184 426C528.438 426 -3 904.989 -3 1391H1916V644.778C1712.01 510.089 1467.07 426 1184 426Z' fill='%231F56FB'/%3E%3Cpath opacity='0.2' d='M939.137 1388H1168C1085.11 1392.54 1009.03 1392.33 939.137 1388H0V532C170.942 569.161 24.2633 1331.32 939.137 1388Z' fill='%231F56FB'/%3E%3Cpath opacity='0.2' d='M1919 147.842V1H984C1325.44 1 1553.06 257.193 1919 147.842Z' fill='%231F56FB'/%3E%3C/g%3E%3Cdefs%3E%3Cfilter id='filter0_d' x='-5' y='1' width='1928' height='1398' filterUnits='userSpaceOnUse' color-interpolation-filters='sRGB'%3E%3CfeFlood flood-opacity='0' result='BackgroundImageFix'/%3E%3CfeColorMatrix in='SourceAlpha' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0'/%3E%3CfeOffset dy='4'/%3E%3CfeGaussianBlur stdDeviation='2'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0'/%3E%3CfeBlend mode='normal' in2='BackgroundImageFix' result='effect1_dropShadow'/%3E%3CfeBlend mode='normal' in='SourceGraphic' in2='effect1_dropShadow' result='shape'/%3E%3C/filter%3E%3CclipPath id='clip0'%3E%3Crect width='1920' height='1390' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
+}
+
+.pull-right{
+  float: right !important;
+}
+
+.pull-left{
+  float: left !important;
+}
+a:hover{
+  text-decoration: none;
+}
+/*Login page*/
+
+.login-page #logo{
+  margin: 35px 0;
+  /*height: 100px;*/
+  width: 100%;
+}
+
+.login-page #logo img{
+  display: block;
+  margin: auto;
+  width: 200px;
+}
+
+.login-page #businessmen-wrapper{
+  padding-right: 0;
+  margin: auto 0 0 8.333333%;
+}
+.login-page #businessmen{
+  float: right;
+  width: 60%;
+}
+
+.login-page #tree-wrapper{
+  padding-left: 0;
+  margin: auto 0 0 0;
+}
+
+.login-page #tree{
+  float: left;
+  width: 217px;
+}
+
+.login-page #login-form-wrapper{
+  padding: 0;
+}
+
+.login-page .card-header, .forget-password .card-header, .card-body{
+  padding: 25px 80px;
+  background-color: #FAFBFD;
+}
+
+.login-page .card-header, .forget-password .card-header{
+  border-bottom: none;
+  color: rgba(23, 44, 120, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 61px;
+  letter-spacing: 0;
+  padding-bottom: 0;
+
+}
+
+.login-page .card-body label, .forget-password .card-body label, .card-body label{
+  font-family: Noto Sans;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 35px;
+  letter-spacing: 0em;
+}
+
+.login-page .card-body .input-group-text{
+  background-color: #fff;
+  border-right: none;
+  padding: 13px;
+  border-radius: .7em 0 0 .7em ;
+}
+
+.card-body .form-control{
+  background-color: #fff;
+  padding: 25px;
+  border-radius: .7em;
+}
+
+.input-group-with-prepend .form-control{
+  background-color: #fff;
+  border-left: none;
+  padding: 25px 25px 25px 0;
+  border-radius: 0 .7em .7em 0;
+}
+
+.input-group-with-prepend .form-control:focus{
+  box-shadow: none;
+  border: 1px solid #ced4da;
+  border-left: none;
+}
+
+.login-page .login-button, .full-width-button{
+  padding: 18px;
+  width: 100%;
+  border-radius: 1em;
+}
+
+.login-page .forgot-password{
+  font-family: Roboto;
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 14px;
+  letter-spacing: 0em;
+
+}
+
+.login-page .login-footer-text{
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+.login-page .login-footer-text a{
+  font-family: Roboto;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0em;
+  text-align: left;
+}
+
+/*login page ends*/
+
+/*header start*/
+
+.header{
+  width: 100%;
+  background-color: #243D89;
+  min-height: 70px;
+}
+
+
+#forget-form-wrapper{
+  margin-top: 150px;
+}

@@ -1,0 +1,20 @@
+<button class="btn-primary m-2 m-2" (click)="getList()">Device List</button>
+<button class="btn-primary m-2" (click)="editDevice()">Edit Device</button>
+<button class="btn-primary m-2" (click)="addDevice()">Add Device</button>
+<button class="btn-primary m-2" (click)="verifyDevice()">Verify Device</button>
+<button class="btn-primary m-2" (click)="deleteDevice()">Delete Device</button>
+<br>
+<button class="btn-primary m-2" (click)="userDetails()">User Details</button>
+<button class="btn-primary m-2" (click)="userList()">User List</button>
+<button class="btn-primary m-2" (click)="userEdit()">User Edit</button>
+<br>
+
+<input class="text-danger form-control-file m-2" type="file" id="file" (change)="handleFileInput($event.target.files)">
+<button class="btn-primary m-2" (click)="updateProfilePhoto()">Update Profile Photo</button>
+<br>
+<button class="btn-primary m-2" (click)="applicationList()">Application List</button>
+<button class="btn-primary m-2" (click)="assignUser()">Assign Application to User</button>
+<button class="btn-primary m-2" (click)="unAssignUser()">UnAssign Application from User</button>
+<button class="btn-primary m-2" (click)="logout()">Logout</button>
+<br>
+<button class="btn-primary m-2" (click)="categoryList()">Category List</button>

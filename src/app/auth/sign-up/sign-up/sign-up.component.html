@@ -1,0 +1,165 @@
+
+
+<div class="container-fluid forget-password">
+  <div class="row">
+
+    <div id="forget-form-wrapper" class="col-md-6 offset-3">
+      <div class="card">
+        <div class="card-header">
+          Sign Up
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="onSubmit()" [formGroup]="form">
+            <div class="row">
+              <div class="col-md-6">
+                <label for="first_name">First Name</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="first_name" placeholder="First Name" formControlName="firstName">
+                </div>
+                <div class="mb3">
+                  <small *ngIf="submitted && f.firstName.errors" class="text-danger">
+                    <span *ngIf="f.firstName.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <label for="last_name">Last Name</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="last_name" placeholder="Last Name" formControlName="lastName">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.lastName.errors" class="text-danger">
+                    <span *ngIf="f.lastName.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <label for="user_name">User Name</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="user_name" placeholder="User Name" formControlName="userName">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.userName.errors" class="text-danger">
+                    <span *ngIf="f.userName.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <label for="email">Email Address</label>
+                <div class="input-group mb-3">
+                  <input type="email" class="form-control" id="email" placeholder="Email Address" formControlName="emailAddress">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.emailAddress.errors" class="text-danger">
+                    <span *ngIf="f.emailAddress.errors.required">This field is required</span>
+                    <span *ngIf="f.emailAddress.errors.email">Invalid email format</span>
+                  </small>
+                </div>
+
+                <label for="password">Password</label>
+                <div class="input-group mb-3">
+                  <input type="password" class="form-control" id="password" placeholder="Password" formControlName="password">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.password.errors" class="text-danger">
+                    <span *ngIf="f.password.errors.required">This field is required</span>
+                    <span *ngIf="f.password.errors.minlength">Password should be at least 8 characters</span>
+                  </small>
+                </div>
+
+                <div class="mb-3 text-center">
+                  <span>Already have an account! <a routerLink="/" class="text-primary">Log in</a></span>
+                </div>
+
+              </div>
+
+              <div class="col-md-6">
+                <label for="phone_number">Phone Number</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="phone_number" placeholder="Phone Number" formControlName="phoneNumber">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.phoneNumber.errors" class="text-danger">
+                    <span *ngIf="f.phoneNumber.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <label for="country">Country</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="country" placeholder="Country" formControlName="country">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.country.errors" class="text-danger">
+                    <span *ngIf="f.country.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <div class="row">
+                  <div class="col-md-6">
+                    <label for="state">State</label>
+                    <div class="input-group mb-3">
+                      <input type="text" class="form-control" id="state" placeholder="State" formControlName="state">
+                    </div>
+
+                    <div class="mb3">
+                      <small *ngIf="submitted && f.state.errors" class="text-danger">
+                        <span *ngIf="f.state.errors.required">This field is required</span>
+                      </small>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="city">City</label>
+                    <div class="input-group mb-3">
+                      <input type="text" class="form-control" id="city" placeholder="City" formControlName="city">
+                    </div>
+
+                    <div class="mb3">
+                      <small *ngIf="submitted && f.city.errors" class="text-danger">
+                        <span *ngIf="f.city.errors.required">This field is required</span>
+                      </small>
+                    </div>
+                  </div>
+
+                </div>
+
+                <label for="address">Address</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="address" placeholder="Address" formControlName="address">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.address.errors" class="text-danger">
+                    <span *ngIf="f.address.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+                <label for="zip_code">Zip Code</label>
+                <div class="input-group mb-3">
+                  <input type="text" class="form-control" id="zip_code" placeholder="Zip Code" formControlName="zipCode">
+                </div>
+
+                <div class="mb3">
+                  <small *ngIf="submitted && f.zipCode.errors" class="text-danger">
+                    <span *ngIf="f.zipCode.errors.required">This field is required</span>
+                  </small>
+                </div>
+
+
+                <button class="btn btn-primary full-width-button text-center" type="submit">Next</button>
+
+
+              </div>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
